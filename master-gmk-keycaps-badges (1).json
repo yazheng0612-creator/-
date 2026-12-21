@@ -36,6 +36,13 @@
       "isExpanded": true
     },
     {
+      "id": "container",
+      "name": "Container Format",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
       "id": "audio",
       "name": "Audio Format",
       "color": "#00000000",
@@ -64,13 +71,6 @@
       "isExpanded": true
     },
     {
-      "id": "channels",
-      "name": "Audio Channels",
-      "color": "#00000000",
-      "borderColor": "#00000000",
-      "isExpanded": true
-    },
-    {
       "id": "codec",
       "name": "Video Codec",
       "color": "#00000000",
@@ -78,15 +78,15 @@
       "isExpanded": true
     },
     {
-      "id": "delivery",
-      "name": "Debrid & Delivery",
+      "id": "channels",
+      "name": "Audio Channels",
       "color": "#00000000",
       "borderColor": "#00000000",
       "isExpanded": true
     },
     {
-      "id": "container",
-      "name": "Container Format",
+      "id": "delivery",
+      "name": "Debrid & Delivery",
       "color": "#00000000",
       "borderColor": "#00000000",
       "isExpanded": true
@@ -1956,6 +1956,19 @@
       "type": "filter"
     },
     {
+      "id": "960e1c49-921a-497e-b4a5-abc236ecd473",
+      "groupId": "resolution",
+      "name": "New badge",
+      "pattern": "",
+      "imageURL": "",
+      "tagColor": "#FF2A3140",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": false,
+      "type": "filter"
+    },
+    {
       "id": "dv-p7",
       "groupId": "hdr",
       "name": "DV Profile 7",
@@ -1965,7 +1978,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "isEnabled": true,
+      "isEnabled": false,
       "type": "filter"
     },
     {
@@ -1978,7 +1991,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "isEnabled": true,
+      "isEnabled": false,
       "type": "filter"
     },
     {
@@ -2023,9 +2036,9 @@
     {
       "id": "hlg",
       "groupId": "hdr",
-      "name": "HLG",
-      "pattern": "(?i)\\bhlg\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/hlg.png",
+      "name": "IMAX Enhanced",
+      "pattern": "(?i)\\bimax[\\s._-]?enhanced\\b",
+      "imageURL": "https://raw.githubusercontent.com/yazheng0612-creator/-/refs/heads/main/mmexport1797814584376.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
@@ -2036,9 +2049,9 @@
     {
       "id": "sdr",
       "groupId": "hdr",
-      "name": "SDR",
-      "pattern": "(?i)\\bsdr\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/sdr.png",
+      "name": "Dolby Vision",
+      "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b",
+      "imageURL": "https://raw.githubusercontent.com/yazheng0612-creator/-/refs/heads/main/mmexport1797814619963.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
@@ -2062,9 +2075,9 @@
     {
       "id": "dolby-vision",
       "groupId": "hdr",
-      "name": "Dolby Vision",
-      "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b",
-      "imageURL": "https://raw.githubusercontent.com/yazheng0612-creator/-/refs/heads/main/mmexport1797814619963.png",
+      "name": "UHD Blu-ray",
+      "pattern": "(?i)^(?=.*\\buhd[\\s._-]?(?:blu[\\s._-]?ray|bd(?:rip)?)\\b)(?!.*\\bremux\\b)(?!.*\\b(?:bdmv|br[\\s._-]?disk|complete[\\s._-]?(?:uhd[\\s._-]?)?blu[\\s._-]?ray)\\b)",
+      "imageURL": "https://raw.githubusercontent.com/yazheng0612-creator/-/refs/heads/main/mmexport1797814614580.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
@@ -2082,7 +2095,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "isEnabled": true,
+      "isEnabled": false,
       "type": "filter"
     },
     {
@@ -2190,6 +2203,19 @@
       "type": "filter"
     },
     {
+      "id": "861c73af-c937-4af4-9725-60234dd7dc31",
+      "groupId": "hdr",
+      "name": "HLG",
+      "pattern": "(?i)\\bhlg\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/hlg.png",
+      "tagColor": "#FF2A3140",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
       "id": "remux",
       "groupId": "source",
       "name": "REMUX",
@@ -2205,9 +2231,9 @@
     {
       "id": "uhd-bluray",
       "groupId": "source",
-      "name": "UHD Blu-ray",
-      "pattern": "(?i)^(?=.*\\buhd[\\s._-]?(?:blu[\\s._-]?ray|bd(?:rip)?)\\b)(?!.*\\bremux\\b)(?!.*\\b(?:bdmv|br[\\s._-]?disk|complete[\\s._-]?(?:uhd[\\s._-]?)?blu[\\s._-]?ray)\\b)",
-      "imageURL": "https://raw.githubusercontent.com/yazheng0612-creator/-/refs/heads/main/mmexport1797814614580.png",
+      "name": "SDR",
+      "pattern": "(?i)\\bsdr\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/sdr.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
@@ -2225,7 +2251,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "isEnabled": true,
+      "isEnabled": false,
       "type": "filter"
     },
     {
@@ -2411,6 +2437,71 @@
       "type": "filter"
     },
     {
+      "id": "mkv",
+      "groupId": "container",
+      "name": "MKV",
+      "pattern": "(?i)\\bmkv\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/mkv.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "mp4",
+      "groupId": "container",
+      "name": "MP4",
+      "pattern": "(?i)\\bmp4\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/mp4.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "m2ts",
+      "groupId": "container",
+      "name": "M2TS",
+      "pattern": "(?i)\\b(?:m2ts|bdav)\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/ts.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "avi",
+      "groupId": "container",
+      "name": "AVI",
+      "pattern": "(?i)\\bavi\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/avi.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "9f0eaaa6-9882-4171-82ff-8f9d86386d03",
+      "groupId": "container",
+      "name": "ISO 光盘映像",
+      "pattern": "(?is)^(?:(?!(?:\\bmkv\\b|\\bmp4\\b|\\b(m2ts|\\.ts\\b)\\b|\\bavi\\b)).)*?\\biso\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/iso.png",
+      "tagColor": "#FF2A3140",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
       "id": "atmos",
       "groupId": "audio",
       "name": "Dolby Atmos",
@@ -2452,14 +2543,14 @@
     {
       "id": "dd",
       "groupId": "audio",
-      "name": "Dolby Digital",
-      "pattern": "(?i)^(?=.*(?:\\bdd(?:[\\s._-]?[1-7][\\s._][01])?\\b|\\bac[\\s._-]?3\\b|\\bdolby[\\s._-]?digital\\b(?![\\s._-]?plus)))(?!.*(?:\\bddp|\\bdd\\+|\\be[\\s._-]?ac[\\s._-]?3\\b|dolby[\\s._-]?digital[\\s._-]?plus))",
-      "imageURL": "https://raw.githubusercontent.com/suyashratnaparkhi/NuvioBadges/main/src/audiotech_dolby_digital.png",
+      "name": "Blu-ray",
+      "pattern": "(?i)^(?=.*\\b(?:blu[\\s._-]?ray|bd[\\s._-]?rip|br[\\s._-]?rip)\\b)(?!.*\\bremux\\b)(?!.*\\buhd[\\s._-]?(?:blu[\\s._-]?ray|bd)\\b)(?!.*\\b(?:bdmv|br[\\s._-]?disk|complete[\\s._-]?blu[\\s._-]?ray)\\b)",
+      "imageURL": "https://raw.githubusercontent.com/suyashratnaparkhi/NuvioBadges/main/src/source_blu_ray_disc.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "isEnabled": false,
+      "isEnabled": true,
       "type": "filter"
     },
     {
@@ -2853,6 +2944,110 @@
       "type": "filter"
     },
     {
+      "id": "hevc",
+      "groupId": "codec",
+      "name": "HEVC H.265",
+      "pattern": "(?i)\\b(?:x265|h[\\s._-]?265|hevc)\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/hevc.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "avc",
+      "groupId": "codec",
+      "name": "AVC H.264",
+      "pattern": "(?i)\\b(?:x264|h[\\s._-]?264|avc)\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/avc.png",
+      "tagColor": "#00000000",
+      "borderColor": "#FF000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "av1",
+      "groupId": "codec",
+      "name": "AV1",
+      "pattern": "(?i)\\bav1\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/av1.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "vvc",
+      "groupId": "codec",
+      "name": "VVC H.266",
+      "pattern": "(?i)\\b(?:x266|h[\\s._-]?266|vvc)\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/vvc.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "vp9",
+      "groupId": "codec",
+      "name": "DV Profile 7",
+      "pattern": "(?i)\\b(?:fel|mel|p7|dv7|dvp7|profile[\\s._-]?7)\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Neon/dv-p7.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "vc1",
+      "groupId": "codec",
+      "name": "DV Profile 8",
+      "pattern": "(?i)\\bvc[\\s._-]?1\\b",
+      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Neon/dv-p8.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
+      "id": "mpeg2",
+      "groupId": "codec",
+      "name": "MPEG-2",
+      "pattern": "(?i)\\bmpeg[\\s._-]?2\\b",
+      "imageURL": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/themes/gmk-keycaps/badges/mpeg2.webp",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": false,
+      "type": "filter"
+    },
+    {
+      "id": "xvid",
+      "groupId": "codec",
+      "name": "XviD / DivX",
+      "pattern": "(?i)\\b(?:xvid|divx)\\b",
+      "imageURL": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/themes/gmk-keycaps/badges/xvid.webp",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "filled",
+      "isEnabled": false,
+      "type": "filter"
+    },
+    {
       "id": "7.1",
       "groupId": "channels",
       "name": "7.1 Surround",
@@ -2918,110 +3113,6 @@
       "type": "filter"
     },
     {
-      "id": "hevc",
-      "groupId": "codec",
-      "name": "HEVC H.265",
-      "pattern": "(?i)\\b(?:x265|h[\\s._-]?265|hevc)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/hevc.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "avc",
-      "groupId": "codec",
-      "name": "AVC H.264",
-      "pattern": "(?i)\\b(?:x264|h[\\s._-]?264|avc)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/avc.png",
-      "tagColor": "#00000000",
-      "borderColor": "#FF000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "av1",
-      "groupId": "codec",
-      "name": "AV1",
-      "pattern": "(?i)\\bav1\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/av1.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "vvc",
-      "groupId": "codec",
-      "name": "VVC H.266",
-      "pattern": "(?i)\\b(?:x266|h[\\s._-]?266|vvc)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Text-White/vvc.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "vp9",
-      "groupId": "codec",
-      "name": "VP9",
-      "pattern": "(?i)\\bvp9\\b",
-      "imageURL": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/themes/gmk-keycaps/badges/vp9.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": false,
-      "type": "filter"
-    },
-    {
-      "id": "vc1",
-      "groupId": "codec",
-      "name": "VC-1",
-      "pattern": "(?i)\\bvc[\\s._-]?1\\b",
-      "imageURL": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/themes/gmk-keycaps/badges/vc1.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": false,
-      "type": "filter"
-    },
-    {
-      "id": "mpeg2",
-      "groupId": "codec",
-      "name": "MPEG-2",
-      "pattern": "(?i)\\bmpeg[\\s._-]?2\\b",
-      "imageURL": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/themes/gmk-keycaps/badges/mpeg2.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": false,
-      "type": "filter"
-    },
-    {
-      "id": "xvid",
-      "groupId": "codec",
-      "name": "XviD / DivX",
-      "pattern": "(?i)\\b(?:xvid|divx)\\b",
-      "imageURL": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/themes/gmk-keycaps/badges/xvid.webp",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": false,
-      "type": "filter"
-    },
-    {
       "id": "cached",
       "groupId": "delivery",
       "name": "Cached",
@@ -3044,7 +3135,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "isEnabled": true,
+      "isEnabled": false,
       "type": "filter"
     },
     {
@@ -3162,71 +3253,6 @@
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
       "isEnabled": false,
-      "type": "filter"
-    },
-    {
-      "id": "mkv",
-      "groupId": "container",
-      "name": "MKV",
-      "pattern": "(?i)\\bmkv\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/mkv.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "mp4",
-      "groupId": "container",
-      "name": "MP4",
-      "pattern": "(?i)\\bmp4\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/mp4.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "m2ts",
-      "groupId": "container",
-      "name": "M2TS",
-      "pattern": "(?i)\\b(?:m2ts|bdav)\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/ts.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "avi",
-      "groupId": "container",
-      "name": "AVI",
-      "pattern": "(?i)\\bavi\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/avi.png",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "9f0eaaa6-9882-4171-82ff-8f9d86386d03",
-      "groupId": "container",
-      "name": "ISO 光盘映像",
-      "pattern": "(?is)^(?:(?!(?:\\bmkv\\b|\\bmp4\\b|\\b(m2ts|\\.ts\\b)\\b|\\bavi\\b)).)*?\\biso\\b",
-      "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/iso.png",
-      "tagColor": "#FF2A3140",
-      "borderColor": "#00000000",
-      "textColor": "#FFFFFFFF",
-      "tagStyle": "filled",
-      "isEnabled": true,
       "type": "filter"
     },
     {
