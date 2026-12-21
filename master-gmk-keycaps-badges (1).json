@@ -1907,7 +1907,7 @@
       "id": "720p",
       "groupId": "resolution",
       "name": "720P",
-      "pattern": "(?i)\\b720[pi]\\b",
+      "pattern": "(?is)(?:^(?:(?!\\b(?:4320p|2160p|1440p|1080p|576p|480p|360p|240p|144p)\\b).)*?\\b(?:720p)\\b)",
       "imageURL": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/Badges-Glow-Bar/720p.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
